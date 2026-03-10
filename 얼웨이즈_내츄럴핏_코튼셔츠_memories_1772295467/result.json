@@ -1,0 +1,164 @@
+{
+  "product_code": "얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467",
+  "template_used": "slowand_natural",
+  "sections": [
+    {
+      "section_type": "mood_video",
+      "images": [],
+      "videos": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/mood_video/mood_video_01.mp4"
+      ],
+      "aspect_ratio": "9:16",
+      "resolution": "720p",
+      "media_type": "video"
+    },
+    {
+      "section_type": "main_intro",
+      "images": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/main_intro/main_intro_01.png"
+      ],
+      "videos": [],
+      "aspect_ratio": "3:4",
+      "resolution": "2K",
+      "media_type": "image"
+    },
+    {
+      "section_type": "product_flatlay",
+      "images": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/product_flatlay/product_flatlay_01.png"
+      ],
+      "videos": [],
+      "aspect_ratio": "3:4",
+      "resolution": "2K",
+      "media_type": "image"
+    },
+    {
+      "section_type": "fabric_video",
+      "images": [],
+      "videos": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/fabric_video/fabric_video_01.mp4"
+      ],
+      "aspect_ratio": "9:16",
+      "resolution": "720p",
+      "media_type": "video"
+    },
+    {
+      "section_type": "color_editorial",
+      "images": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/아이보리/color_editorial_아이보리_01.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/아이보리/color_editorial_아이보리_02.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/아이보리/color_editorial_아이보리_03.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/레몬셔벗/color_editorial_레몬셔벗_01.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/레몬셔벗/color_editorial_레몬셔벗_02.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/레몬셔벗/color_editorial_레몬셔벗_03.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/메론/color_editorial_메론_01.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/메론/color_editorial_메론_02.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/메론/color_editorial_메론_03.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/워터리블루/color_editorial_워터리블루_01.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/워터리블루/color_editorial_워터리블루_02.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/워터리블루/color_editorial_워터리블루_03.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/비비드블루/color_editorial_비비드블루_01.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/비비드블루/color_editorial_비비드블루_02.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/비비드블루/color_editorial_비비드블루_03.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/네이비/color_editorial_네이비_01.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/네이비/color_editorial_네이비_02.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/네이비/color_editorial_네이비_03.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/체리레드/color_editorial_체리레드_01.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/체리레드/color_editorial_체리레드_02.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_editorial/체리레드/color_editorial_체리레드_03.png"
+      ],
+      "videos": [],
+      "aspect_ratio": "3:4",
+      "resolution": "2K",
+      "media_type": "image"
+    },
+    {
+      "section_type": "color_comparison",
+      "images": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/color_comparison/color_comparison_01.png"
+      ],
+      "videos": [],
+      "aspect_ratio": "3:4",
+      "resolution": "2K",
+      "media_type": "image"
+    },
+    {
+      "section_type": "detail_closeup",
+      "images": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/detail_closeup/detail_closeup_01.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/detail_closeup/detail_closeup_02.png",
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/detail_closeup/detail_closeup_03.png"
+      ],
+      "videos": [],
+      "aspect_ratio": "3:4",
+      "resolution": "2K",
+      "media_type": "image"
+    },
+    {
+      "section_type": "styling_guide",
+      "images": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/styling_guide/styling_guide_01.png"
+      ],
+      "videos": [],
+      "aspect_ratio": "3:4",
+      "resolution": "2K",
+      "media_type": "image"
+    },
+    {
+      "section_type": "model_info_card",
+      "images": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/model_info_card/model_info_card_01.png"
+      ],
+      "videos": [],
+      "aspect_ratio": "3:4",
+      "resolution": "2K",
+      "media_type": "image"
+    },
+    {
+      "section_type": "size_chart",
+      "images": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/size_chart/size_chart_01.png"
+      ],
+      "videos": [],
+      "aspect_ratio": "4:3",
+      "resolution": "2K",
+      "media_type": "image"
+    },
+    {
+      "section_type": "care_info",
+      "images": [
+        "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467/care_info/care_info_01.png"
+      ],
+      "videos": [],
+      "aspect_ratio": "4:3",
+      "resolution": "1K",
+      "media_type": "image"
+    }
+  ],
+  "copy_result": {
+    "selling_points": [
+      "촉촉한 텐셀 혼방 원단으로 입는 순간 느껴지는 편안함",
+      "슬로우앤드만의 감성적인 자수 포인트로 유니크함 더하기",
+      "봄 시즌 매일 입고 싶은 다양한 컬러 바리에이션",
+      "부담스럽지 않은 내츄럴핏으로 여유로운 실루엣 연출",
+      "데일리룩부터 에디토리얼 무드까지, 다채로운 스타일링 활용도"
+    ],
+    "hashtags": [
+      "#슬로우앤드",
+      "#얼웨이즈셔츠",
+      "#내츄럴핏셔츠",
+      "#텐셀셔츠",
+      "#자수셔츠",
+      "#봄셔츠추천",
+      "#꾸안꾸룩",
+      "#데일리셔츠",
+      "#2030여성패션"
+    ],
+    "description": "피부에 닿는 촉감이 부드러운 텐셀 베이스 원단에 코튼과 나일론을 블렌딩하여 더욱 편안하고 내츄럴한 핏을 선사합니다. 슬로우앤드 특유의 감성이 느껴지는 자수 포인트는 소장 가치를 높이며, 봄 시즌 내내 다양한 하의와 매치하여 스타일리시한 데일리룩을 완성해보세요.",
+    "model_descriptions": [
+      "Model 1: Height 168cm / Weight 50kg / Fitting Size Free",
+      "Model 2: Height 163cm / Weight 47kg / Fitting Size Free"
+    ]
+  },
+  "output_directory": "output/얼웨이즈_내츄럴핏_코튼셔츠_memories_1772295467"
+}
